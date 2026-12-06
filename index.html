@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git & GitHub Command Guide</title>
+<meta name="description" content="Search any Git or GitHub command and get an example, a plain-English explanation and a preview of its output.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <h1>Git &amp; GitHub, one command at a time</h1>
+  <p>Say what you want to do, like <em>undo</em>, <em>upload</em> or <em>new branch</em>. Get the command, an example and what it prints.</p>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search a command or a goal… (press / to focus)" autocomplete="off" aria-label="Search commands">
+    <ul id="sug" class="sug" role="listbox" hidden></ul>
+  </div>
+  <div class="quick" id="quick"></div>
+</header>
+<main>
+  <nav class="filters" id="filters" aria-label="Categories"></nav>
+  <p class="count" id="count" aria-live="polite"></p>
+  <section class="list" id="list"></section>
+</main>
+<footer>Made for learning. Click Preview on any command to watch it run.</footer>
+<script src="commands.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
